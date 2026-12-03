@@ -132,7 +132,7 @@ class SortKeyFadeActivity : ComponentActivity() {
     companion object {
         val ISSUE = Issue(
             title = "symbol-sort-key: new symbol is shown, hidden and faded in",
-            url = null,
+            url = "https://github.com/maplibre/maplibre-native/issues/5194",
             steps = listOf(
                 "Press \"Set new points\" without touching the map. A blue square (sort key 1) " +
                     "and a red square (sort key 2) are set as the new data of a GeoJSON source.",

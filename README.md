@@ -9,7 +9,7 @@ instead, and a map on which to try it.
 
 | Issue | Code | Reported |
 |---|---|---|
-| With `symbol-sort-key`, a new symbol with `icon-allow-overlap` is shown, hidden and faded in unless it has the lowest sort key in its tile | [SortKeyFadeActivity.kt](app/src/main/java/com/example/maplibreissues/issues/SortKeyFadeActivity.kt) | not filed yet |
+| With `symbol-sort-key`, a new symbol with `icon-allow-overlap` is shown, hidden and faded in unless it has the lowest sort key in its tile | [SortKeyFadeActivity.kt](app/src/main/java/com/example/maplibreissues/issues/SortKeyFadeActivity.kt) | [#5194](https://github.com/maplibre/maplibre-native/issues/5194) |
 
 ## Running
 
